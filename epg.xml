@@ -2,31 +2,6 @@
   <channel id="iNews.yt">
     <display-name lang="en">Official iNews</display-name>
   </channel>
-  <programme channel="iNews.yt" start="20261210020000 +0000" stop="20261210050000 +0000">
-    <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
-    <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
-    <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
-  </programme>
-  <programme channel="iNews.yt" start="20261210050000 +0000" stop="20261210080000 +0000">
-    <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
-    <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
-    <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
-  </programme>
-  <programme channel="iNews.yt" start="20261210080000 +0000" stop="20261210110000 +0000">
-    <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
-    <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
-    <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
-  </programme>
-  <programme channel="iNews.yt" start="20261210110000 +0000" stop="20261210140000 +0000">
-    <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
-    <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
-    <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
-  </programme>
-  <programme channel="iNews.yt" start="20261210140000 +0000" stop="20261210170000 +0000">
-    <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
-    <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
-    <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
-  </programme>
   <programme channel="iNews.yt" start="20261210170000 +0000" stop="20261210200000 +0000">
     <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
     <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
@@ -38,6 +13,31 @@
     <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
   </programme>
   <programme channel="iNews.yt" start="20261210230000 +0000" stop="20261211020000 +0000">
+    <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
+    <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
+    <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
+  </programme>
+  <programme channel="iNews.yt" start="20261211020000 +0000" stop="20261211050000 +0000">
+    <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
+    <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
+    <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
+  </programme>
+  <programme channel="iNews.yt" start="20261211050000 +0000" stop="20261211080000 +0000">
+    <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
+    <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
+    <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
+  </programme>
+  <programme channel="iNews.yt" start="20261211080000 +0000" stop="20261211110000 +0000">
+    <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
+    <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
+    <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
+  </programme>
+  <programme channel="iNews.yt" start="20261211110000 +0000" stop="20261211140000 +0000">
+    <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
+    <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
+    <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
+  </programme>
+  <programme channel="iNews.yt" start="20261211140000 +0000" stop="20261211170000 +0000">
     <title lang="en">🔴LIVE STREAMING INEWS TV 24 JAM</title>
     <desc lang="en">Saksikan Live Streaming iNews TV 24 jam non-stop di YouTube OfficaliNews dan https://www.inews.id/. iNews TV menyajikan berbagai program talk show yang mengu...</desc>
     <icon src="https://i.ytimg.com/vi/eAt_MfRJtEc/maxresdefault.jpg?v=6a3df8f3"/>
