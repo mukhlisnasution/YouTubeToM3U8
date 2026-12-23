@@ -2,21 +2,6 @@
   <channel id="iNews.yt">
     <display-name lang="en">Official iNews</display-name>
   </channel>
-  <programme channel="iNews.yt" start="20261223000000 +0000" stop="20261223030000 +0000">
-    <title lang="en">Live Stream</title>
-    <desc lang="en">No description</desc>
-    <icon src=""/>
-  </programme>
-  <programme channel="iNews.yt" start="20261223030000 +0000" stop="20261223060000 +0000">
-    <title lang="en">Live Stream</title>
-    <desc lang="en">No description</desc>
-    <icon src=""/>
-  </programme>
-  <programme channel="iNews.yt" start="20261223060000 +0000" stop="20261223090000 +0000">
-    <title lang="en">Live Stream</title>
-    <desc lang="en">No description</desc>
-    <icon src=""/>
-  </programme>
   <programme channel="iNews.yt" start="20261223090000 +0000" stop="20261223120000 +0000">
     <title lang="en">Live Stream</title>
     <desc lang="en">No description</desc>
@@ -38,6 +23,21 @@
     <icon src=""/>
   </programme>
   <programme channel="iNews.yt" start="20261223210000 +0000" stop="20261224000000 +0000">
+    <title lang="en">Live Stream</title>
+    <desc lang="en">No description</desc>
+    <icon src=""/>
+  </programme>
+  <programme channel="iNews.yt" start="20261224000000 +0000" stop="20261224030000 +0000">
+    <title lang="en">Live Stream</title>
+    <desc lang="en">No description</desc>
+    <icon src=""/>
+  </programme>
+  <programme channel="iNews.yt" start="20261224030000 +0000" stop="20261224060000 +0000">
+    <title lang="en">Live Stream</title>
+    <desc lang="en">No description</desc>
+    <icon src=""/>
+  </programme>
+  <programme channel="iNews.yt" start="20261224060000 +0000" stop="20261224090000 +0000">
     <title lang="en">Live Stream</title>
     <desc lang="en">No description</desc>
     <icon src=""/>
